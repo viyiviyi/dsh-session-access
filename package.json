@@ -1,0 +1,62 @@
+{
+  "name": "dsh-session-access",
+  "version": "0.1.0",
+  "description": "会话互访：把会话访问工具授权给指定会话，让它查看其他会话并异步发送消息，并按调用方各自保存口语备注。",
+  "author": "viyiviyi",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viyiviyi/dsh-session-access.git"
+  },
+  "homepage": "https://github.com/viyiviyi/dsh-session-access#readme",
+  "bugs": {
+    "url": "https://github.com/viyiviyi/dsh-session-access/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session",
+    "session-access",
+    "multi-agent"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Session access">
+  <path d="M8.5 6.5 H18.5 A3.5 3.5 0 0 1 22 10 V13 A3.5 3.5 0 0 1 18.5 16.5 H13 L9.5 18.8 V16.5 H8.5 A3.5 3.5 0 0 1 5 13 V10 A3.5 3.5 0 0 1 8.5 6.5 Z" fill="#4f8fb3"/>
+  <path d="M17.5 19.5 H26.5 A3.5 3.5 0 0 1 30 23 V26 A3.5 3.5 0 0 1 26.5 29.5 H22.5 L19 32.8 V29.5 H17.5 A3.5 3.5 0 0 1 14 26 V23 A3.5 3.5 0 0 1 17.5 19.5 Z" fill="#5aa392"/>
+  <circle cx="10" cy="11.5" r="1.15" fill="#f4f8fa"/>
+  <circle cx="13.5" cy="11.5" r="1.15" fill="#f4f8fa"/>
+  <circle cx="17" cy="11.5" r="1.15" fill="#f4f8fa"/>
+  <circle cx="20.5" cy="24.5" r="1.1" fill="#f4f8fa"/>
+  <circle cx="24" cy="24.5" r="1.1" fill="#f4f8fa"/>
+</svg>

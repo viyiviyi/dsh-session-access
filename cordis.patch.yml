@@ -1,0 +1,6 @@
+# 会话互访的 bundle 配置层：把本插件挂进 profile。
+# 授权名单与备注不存在这里，而是插件自己的状态文件
+# （默认 $DSH_HOME/dsh-session-access/state.json），只能从 Web 界面修改。
+- insert:
+    - id: session-access
+      name: 'dsh-session-access'

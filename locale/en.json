@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session access",
+    "description": "Grants a session access tools to inspect any session across workspaces and send messages asynchronously without waiting for a reply. Each calling session keeps its own spoken notes for target sessions. Open this plugin on the Plugins page to choose which sessions may use the tools and to edit notes per caller. Sessions without the grant never see these tools."
+  }
+}
